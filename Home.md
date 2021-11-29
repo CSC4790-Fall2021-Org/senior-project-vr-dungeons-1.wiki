@@ -1,6 +1,6 @@
 # Project Stigia: a Procedurally-Generated Dungeon Crawler
 ## Team Members  
-Henry Zinn  
+Team Captain: Henry Zinn  
 Christina LaRow  
 Kevin Sofronas  
 Louis Pitingolo  
