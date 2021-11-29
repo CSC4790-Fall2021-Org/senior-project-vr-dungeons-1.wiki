@@ -1,10 +1,10 @@
 # Project Stigia: a Procedurally-Generated Dungeon Crawler
 ## Team Members  
+Henry Zinn  
 Christina LaRow  
 Kevin Sofronas  
 Louis Pitingolo  
 Connor Skevington  
-Henry Zinn  
 
 ## Abstract  
 Our project will produce a complete, randomly generated, 3D maze that allows the user to explore and encounter other avatars. Users will navigate through a series of connected rooms, feeling as if they are moving through physical space, with added effects such as dynamic lighting, sound, and/or interaction with creatures. The goal is to create an easy way to visualize our randomly generated environments in 3D space, useful for both designers and players.
